@@ -1,0 +1,17 @@
+{
+  "name": "pyodide_block",
+  "type": "Component",
+  "fields": [
+    {
+      "fieldname": "exercise_name",
+      "fieldtype": "Data",
+      "label": "Exercise Name"
+    },
+    {
+      "fieldname": "starter_code",
+      "fieldtype": "Code",
+      "label": "Starter Python Code",
+      "options": "Python"
+    }
+  ]
+}
